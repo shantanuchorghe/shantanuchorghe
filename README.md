@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Shantanu Chorghe
 
-<!--
-**shantanuchorghe/shantanuchorghe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Developer exploring applied AI with TypeScript and Python**
 
-Here are some ideas to get you started:
+I enjoy building useful software. Always learning, always building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+**[Twiggy Genie](https://github.com/shantanuchorghe/twiggy-genie)** — A Next.js and TypeScript food-ordering assistant with chat, MCP tools and simulated checkout.
+
+**[SupportFlow](https://github.com/shantanuchorghe/supportflow)** — A Python furniture-support assistant with cited policy answers, order tracking and human handoff.
+
+**[AI Resume Analyzer](https://github.com/shantanuchorghe/ai-resume-analyzer)** — A Next.js backend for resume parsing, job matching, rewriting and PDF/DOCX exports.
+
+## Tools & interests
+
+TypeScript · Python · JavaScript · Next.js · Applied AI
+
+## Find me
+
+[Portfolio](https://portfolio-shantanuchorghe.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shantanu-chorghe-7989ba263)
